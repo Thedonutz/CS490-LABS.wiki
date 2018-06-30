@@ -1,0 +1,1 @@
+### SOLR (Dogs Use case) *personal idea
