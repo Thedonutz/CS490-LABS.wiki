@@ -14,5 +14,5 @@ Following are Screencaptures and code of the models and running matrices with ac
 
 3.0 Full Source Code
 
-![](https://imgur.com/a/ZZB2eJ2)
+![Classification Model](https://imgur.com/a/ZZB2eJ2)
 
